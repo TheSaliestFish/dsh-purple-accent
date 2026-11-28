@@ -1,0 +1,8 @@
+# dsh-purple-accent — purple accent override for the reasoning-effort slider.
+#
+# This bundle is appended AFTER every theme skin in dsh.profile.bundles, so its
+# client half materialises last and its <style> lands at the end of <head>.
+# It does not own any service; the host half is a no-op that only logs.
+- insert:
+    - id: purple-accent
+      name: 'dsh-purple-accent'
